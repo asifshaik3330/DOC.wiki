@@ -1,0 +1,2 @@
+We are observed OFC_N6 , AF9_N5 , 102B_N7 devices with different measurements with different MCF values to check the error percentage.
+Here 102B_N7 and OFC_N6 are got the less percentage compare to AF9_N5. 
